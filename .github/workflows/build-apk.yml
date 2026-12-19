@@ -34,3 +34,4 @@ jobs:
           name: 學警出更-debug-apk
           path: app/build/outputs/apk/debug/*.apk
           retention-days: 30
+ 
