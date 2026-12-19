@@ -1,0 +1,2 @@
+-keep class com.yuanbao.hkp.patrol.** { *; }
+-keepclassmembers class * { @android.webkit.JavascriptInterface <methods>; }
